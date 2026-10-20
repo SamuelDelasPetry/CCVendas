@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CCVendas · Admin</title><link rel="stylesheet" href="/css/styles.css"></head>
+<body data-pagina="admin"><main>
+<a class="marca" href="/">CC<span>Vendas</span></a><header><p>CCVendas / ADMIN</p><h1>Controle do catálogo</h1><p>Cadastre e gerencie os itens exibidos no catálogo.</p></header>
+<p id="mensagem" role="status" aria-live="polite"></p>
+<section aria-labelledby="titulo-form"><h2 id="titulo-form">Novo item</h2>
+<form id="formulario"><input type="hidden" id="id">
+<label for="nome">Nome</label><input id="nome" required minlength="2" maxlength="100">
+<label for="descricao">Descrição <span>(opcional)</span></label><textarea id="descricao" rows="3" maxlength="500"></textarea>
+<label for="imagem">Link da imagem <span>(opcional)</span></label><input id="imagem" type="url" maxlength="2048" placeholder="https://exemplo.com/produto.jpg">
+<label for="quantidade">Quantidade</label><input id="quantidade" type="number" min="0" max="9007199254740991" step="1" required value="0">
+<div class="acoes"><button type="submit" id="salvar">Cadastrar item</button><button type="button" id="cancelar" class="secundario" hidden>Cancelar edição</button></div>
+</form></section>
+<section aria-labelledby="titulo-lista"><h2 id="titulo-lista">Itens cadastrados</h2><div class="tabela"><table><caption>Lista de itens e quantidades</caption><thead><tr><th scope="col">Nome</th><th scope="col">Descrição</th><th scope="col">Quantidade</th><th scope="col">Ações</th></tr></thead><tbody id="itens"></tbody></table></div></section>
+</main><footer>CCVendas · Administração</footer><script src="/js/api.js"></script><script src="/js/app.js"></script></body></html>
